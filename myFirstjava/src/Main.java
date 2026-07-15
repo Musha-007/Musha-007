@@ -1,19 +1,19 @@
 class Human{
+    int age;
+    String name;
 
-    // encapsulation is using the variable form the same call only
-    private String name ="Musharath";
-
-    public String getName() {
-        return name;
+    // Constructor
+    // Constructor name should always be same as class name
+    // No return type for constructors
+    public Human(){ // Default constructor
+        System.out.println("In constructor");
+        age=12;
+        name="Aalam";
     }
-    // this keyword indicates the current object
-    public void setName(String name) {
+    // Constructor overloading
+    public Human(int age, String name){
+        this.age = age;
         this.name = name;
-    }
-
-    //use methods for using the private variables
-    public void printing_method(Human obj1){
-        System.out.println(obj1.name);
     }
 }
 
@@ -21,9 +21,7 @@ class Human{
 public class Main {
     public static void main(String[] args){
         Human obj1 = new Human();
-        obj1.printing_method(obj1);
-        obj1.setName("Aalam");
-        obj1.printing_method(obj1);
+        Human obj2 = new Human(18,"Musharath");
 
     }
 }
